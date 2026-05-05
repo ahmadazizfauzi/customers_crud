@@ -1,0 +1,128 @@
+/* Dashboard Styles */
+
+:root {
+    color-scheme: dark;
+}
+
+html,
+body {
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInBottom {
+    from {
+        transform: translateY(50px) translateX(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0) translateX(0);
+        opacity: 1;
+    }
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    animation: slideIn 0.3s ease-out;
+}
+
+/* SweetAlert2 Dark Theme Styling */
+.swal2-popup {
+    background-color: #1f2937 !important;
+    color: #f3f4f6 !important;
+    border: 1px solid #374151 !important;
+}
+
+.swal2-title {
+    color: #f3f4f6 !important;
+    font-size: 1.5rem !important;
+}
+
+.swal2-html-container {
+    color: #d1d5db !important;
+    font-size: 1rem !important;
+}
+
+/* Success Icon */
+.swal2-icon.swal2-success {
+    border-color: #10b981 !important;
+    background-color: transparent !important;
+}
+
+.swal2-icon.swal2-success [class^="swal2-success"] {
+    border-color: #10b981 !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-line-tip,
+.swal2-icon.swal2-success .swal2-success-line-long {
+    background-color: #10b981 !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-ring {
+    border-color: #10b981 !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-fix {
+    background-color: #1f2937 !important;
+}
+
+.swal2-icon.swal2-success.swal2-animate-success-icon
+    .swal2-success-circular-line {
+    background-color: transparent !important;
+}
+
+/* Error Icon */
+.swal2-icon.swal2-error {
+    border-color: #dc2626 !important;
+    background-color: transparent !important;
+}
+
+.swal2-icon.swal2-error .swal2-x-mark {
+    background-color: transparent !important;
+}
+
+.swal2-icon.swal2-error [class^="swal2-x-mark-line"] {
+    background-color: #dc2626 !important;
+}
+
+/* Buttons */
+.swal2-confirm {
+    background-color: #06b6d4 !important;
+    color: #fff !important;
+    border: none !important;
+}
+
+.swal2-confirm:hover {
+    background-color: #0891b2 !important;
+}
+
+.swal2-cancel {
+    background-color: #4b5563 !important;
+    color: #fff !important;
+}
+
+/* Timer Progress Bar */
+.swal2-timer-progress-bar {
+    height: 3px !important;
+    background: linear-gradient(to right, #06b6d4, #0891b2) !important;
+}
+
+.swal2-timer-progress-bar.swal2-timer-progress-bar-error {
+    background: linear-gradient(to right, #dc2626, #991b1b) !important;
+}
