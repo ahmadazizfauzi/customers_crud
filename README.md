@@ -2,6 +2,79 @@
 
 This documentation explains the CRUD endpoints for the `customer` resource in this Laravel application.
 
+## Setup & Installation
+
+Follow these steps to set up the project locally:
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/ahmadazizfauzi/customers_crud.git
+cd customers_crud
+```
+
+### 2. Install Dependencies
+
+```bash
+composer install
+```
+
+### 3. Setup Environment File
+
+Copy the `.env.example` file to `.env`:
+
+```bash
+copy .env.example .env
+```
+
+Or on Linux/Mac:
+
+```bash
+cp .env.example .env
+```
+
+### 4. Configure Database
+
+Edit the `.env` file and update the database configuration:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=customers_crud
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Adjust the values according to your database setup.
+
+### 5. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Run Migrations and Seeders
+
+```bash
+php artisan migrate:refresh --seed
+```
+
+This will:
+
+- Create all database tables
+- Populate sample data from seeders
+
+### 7. Start Development Server
+
+```bash
+php artisan serve
+```
+
+The application will run at `http://127.0.0.1:8000`
+
+---
+
 ## Base URL
 
 All endpoints are under the prefix:
