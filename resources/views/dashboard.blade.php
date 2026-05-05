@@ -9,7 +9,7 @@
         <h1 class="text-2xl md:text-3xl font-bold text-white">Customer Management</h1>
         <button onclick="openAddModal()"
             class="px-4 py-2 bg-cyan-500 hover:bg-cyan-600 text-white rounded-lg font-semibold transition shadow-lg hover:shadow-xl cursor-pointer border-2 border-cyan-400 text-sm">
-            ➕ Add Customer
+            + Add Customer
         </button>
     </div>
 
